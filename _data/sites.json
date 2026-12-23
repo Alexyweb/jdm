@@ -14721,10 +14721,16 @@
         ]
     },
     {
-        "name": "MySpace",
-        "url": "https://myspace.com/settings/profile",
+        "name": "MyVirtualGift",
+        "url": "https://myvirtualgift.com/privacy-policy",
         "difficulty": "easy",
-        "domains": ["myspace.com"]
+        "domains": ["myvirtualgift.com"]
+    },
+     {
+        "name": "Myntra",
+        "url": "https://www.myntra.com/my/profile/edit",
+        "difficulty": "easy",
+        "domains": ["myntra.com"]
     },
     {
         "name": "Myworkdayjobs.com",
@@ -16130,6 +16136,12 @@
             "openweathermap.org",
             "home.openweathermap.org"
         ]
+    },
+     {
+        "name": "Open When Letters",
+        "url": "https://openwhenlettersapp.com",
+        "difficulty": "easy",
+        "domains": ["openwhenlettersapp.com"]
     },
     {
         "name": "Opera",
